@@ -1,0 +1,7 @@
+{
+  "name": "test",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/tracking.test.js tests/form-validation.test.js"
+  }
+}
